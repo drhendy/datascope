@@ -142,6 +142,18 @@ section{padding:52px 0}
 .svc .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .chip{font-size:.78rem;background:var(--surface2);border:1px solid var(--line);color:var(--muted);padding:3px 10px;border-radius:999px}
 .svc .acts{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap}
+/* ---------- academy ---------- */
+.academy-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.track{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px}
+.track-head{display:flex;gap:12px;align-items:flex-start}
+.track-head .ic{width:46px;height:46px;border-radius:12px;background:var(--primary-soft);display:grid;place-items:center;flex:none}
+.track-head .ic svg{width:24px;height:24px;stroke:var(--primary)}
+.track-head h3{font-size:1.15rem}
+.track-head p{color:var(--muted);font-size:.92rem;margin-top:2px}
+.course-list{display:grid;gap:12px}
+.academy-note{color:var(--muted);font-size:.95rem;margin-top:18px;text-align:center}
+@media(max-width:700px){.academy-grid{grid-template-columns:1fr}}
+
 /* ---------- modal ---------- */
 .overlay{position:fixed;inset:0;background:rgba(6,24,33,.55);z-index:90;display:none;align-items:flex-end;justify-content:center;padding:0}
 .overlay.open{display:flex}
@@ -317,6 +329,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
       <a href="#why">لماذا DataScope</a>
       <a href="#catalog">القطاعات والخدمات</a>
       <a href="#how">كيف تطلب</a>
+      <a href="#academy">الأكاديمية</a>
       <a href="#faq">أسئلة شائعة</a>
       <a href="#brand">الشعار والغلاف</a>
     </nav>
@@ -447,6 +460,200 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
   </div>
 </section>
 
+<section id="academy">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">أكاديمية داتا سكوب</div>
+      <h2>أكاديمية داتا سكوب</h2>
+      <p>كورسات تدريبية عملية في أهم قطاعات التكنولوجيا — من الصفر إلى الاحتراف، للأفراد والمؤسسات. اختر مسارك، وسجّل اهتمامك بالكورس ليصلك فريقنا بالتفاصيل.</p>
+    </div>
+    <div class="academy-grid">
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M4 12h16"/></svg></span>
+          <div><h3>الأتمتة</h3><p>حوّل المهام المتكررة إلى أنظمة تعمل وحدها — من أول Workflow حتى نظام أتمتة كامل لشركتك.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات الأتمتة بـ n8n</h5>
+            <p>تعلّم بناء Workflows وربط الأدوات والتطبيقات ببعضها، وأتمت مهامك اليومية المتكررة من الصفر.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات الأتمتة بـ n8n">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>أتمتة الأعمال بالذكاء الاصطناعي</h5>
+            <p>ادمج ChatGPT وClaude في أنظمة عملك لكتابة الردود وتحليل البيانات وتنفيذ المهام تلقائيًا.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 16 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أتمتة الأعمال بالذكاء الاصطناعي">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>بناء أنظمة أتمتة جاهزة للشركات</h5>
+            <p>صمّم أنظمة أتمتة متكاملة — تقارير ومتابعة عملاء وإيميلات — وقدّمها كخدمة جاهزة للشركات.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 20 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="بناء أنظمة أتمتة جاهزة للشركات">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/><circle cx="12" cy="12" r="2"/></svg></span>
+          <div><h3>الذكاء الاصطناعي</h3><p>افهم الذكاء الاصطناعي واستخدمه عمليًا — من الأساسيات إلى بناء تطبيقات ووكلاء أذكياء.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات الذكاء الاصطناعي وتعلم الآلة</h5>
+            <p>مدخل عملي لمفاهيم الذكاء الاصطناعي وتعلم الآلة وتطبيقاتها في العمل والحياة اليومية.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات الذكاء الاصطناعي وتعلم الآلة">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>بناء تطبيقات بالذكاء الاصطناعي</h5>
+            <p>ابنِ تطبيقات عملية تعتمد على نماذج الذكاء الاصطناعي: من الفكرة إلى منتج يعمل فعلًا.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="بناء تطبيقات بالذكاء الاصطناعي">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء</h5>
+            <p>اكتب أوامر احترافية وابنِ وكلاء أذكياء ينفذون مهام متعددة الخطوات نيابة عنك.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <div><h3>أمن المعلومات</h3><p>احمِ نفسك وعملك ومؤسستك — من تأمين الحسابات إلى التصدي للاختراق والنصب الإلكتروني.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات أمن المعلومات وحماية الحسابات</h5>
+            <p>تعلّم حماية حساباتك وأجهزتك وبياناتك من السرقة والاختراق بخطوات عملية بسيطة.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 10 ساعات تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات أمن المعلومات وحماية الحسابات">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>الحماية من الاختراق والنصب الإلكتروني</h5>
+            <p>اكتشف أساليب الاحتيال والروابط الخبيثة، وتعلّم كيف تحمي نفسك وعملك منها.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="الحماية من الاختراق والنصب الإلكتروني">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>أمن الشبكات والبيانات للمؤسسات</h5>
+            <p>أسس حماية شبكات وبيانات المؤسسات: سياسات أمنية وصلاحيات وخطط استجابة للحوادث.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أمن الشبكات والبيانات للمؤسسات">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></span>
+          <div><h3>تحليل البيانات</h3><p>حوّل الجداول والأرقام إلى قرارات — من Excel إلى Python إلى لوحات مؤشرات تفاعلية.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات تحليل البيانات وExcel</h5>
+            <p>من تنظيف البيانات إلى الجداول المحورية والرسوم البيانية: حلّل بياناتك بثقة باستخدام Excel.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات تحليل البيانات وExcel">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>تحليل البيانات بـ Python</h5>
+            <p>استخدم Python ومكتبات Pandas لتحليل مجموعات بيانات كبيرة واستخلاص نتائج دقيقة.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="تحليل البيانات بـ Python">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>لوحات المتابعة وتصوير البيانات (Dashboards)</h5>
+            <p>صمّم لوحات مؤشرات تفاعلية تحوّل الأرقام إلى قرارات واضحة لمديرك أو عميلك.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="لوحات المتابعة وتصوير البيانات (Dashboards)">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+          <div><h3>البرمجة وتطوير البرمجيات</h3><p>ابدأ البرمجة من الصفر حتى بناء تطبيقات ويب متكاملة جاهزة للنشر.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات البرمجة بـ Python</h5>
+            <p>ابدأ من الصفر: المتغيرات والشروط والحلقات والدوال، وابنِ أول برامجك خطوة بخطوة.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 16 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات البرمجة بـ Python">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>تطوير مواقع الويب (HTML/CSS/JavaScript)</h5>
+            <p>ابنِ مواقع ويب تفاعلية متجاوبة من الصفر: الهيكل والتصميم والبرمجة.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 20 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="تطوير مواقع الويب (HTML/CSS/JavaScript)">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>بناء تطبيقات ويب متكاملة</h5>
+            <p>اربط الواجهة بقاعدة بيانات وواجهات برمجية، وابنِ تطبيق ويب كاملًا جاهزًا للنشر.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 24 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="بناء تطبيقات ويب متكاملة">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>
+          <div><h3>الحوسبة السحابية</h3><p>انقل عملك إلى السحابة — من الأساسيات إلى إدارة ونشر التطبيقات بثقة.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات الحوسبة السحابية</h5>
+            <p>افهم مفاهيم السحابة وأنواع الخدمات ونماذج النشر، ومتى تختار كل نموذج.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 10 ساعات تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات الحوسبة السحابية">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>خدمات AWS السحابية</h5>
+            <p>تعامل عملي مع أشهر خدمات Amazon: الحوسبة والتخزين وقواعد البيانات وإدارة الهوية.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 16 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="خدمات AWS السحابية">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>إدارة ونشر التطبيقات على السحابة</h5>
+            <p>انشر تطبيقاتك على السحابة وأدرها: حاويات ومراقبة ونسخ احتياطي وتوسّع تلقائي.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="إدارة ونشر التطبيقات على السحابة">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+      <article class="track">
+        <div class="track-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span>
+          <div><h3>التسويق الرقمي</h3><p>وصّل منتجك لجمهوره — من أساسيات التسويق إلى الحملات والإعلانات وتحسين محركات البحث.</p></div>
+        </div>
+        <div class="course-list">
+          <article class="svc">
+            <h5>أساسيات التسويق الرقمي</h5>
+            <p>مدخل شامل للتسويق عبر الإنترنت: القنوات والجمهور وبناء خطة تسويقية عملية.</p>
+            <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات التسويق الرقمي">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>إدارة حملات السوشيال ميديا والإعلانات</h5>
+            <p>خطّط ونفّذ وحلّل حملات إعلانية على منصات التواصل بميزانيات مدروسة.</p>
+            <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="إدارة حملات السوشيال ميديا والإعلانات">سجّل اهتمامك</button></div>
+          </article>
+          <article class="svc">
+            <h5>تحسين محركات البحث (SEO) والمحتوى</h5>
+            <p>حسّن ظهور موقعك في نتائج البحث، واكتب محتوى يجذب الزوار ويحوّلهم إلى عملاء.</p>
+            <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="تحسين محركات البحث (SEO) والمحتوى">سجّل اهتمامك</button></div>
+          </article>
+        </div>
+      </article>
+    </div>
+    <p class="academy-note">كورسات جديدة تُضاف باستمرار — لو مهتم بمجال تاني، اطلب كورس مخصص من نموذج طلب الخدمة.</p>
+  </div>
+</section>
 <!-- ================= REQUEST ================= -->
 <section id="request">
   <div class="wrap">
@@ -703,7 +910,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
     </div>
     <div>
       <b>روابط سريعة</b>
-      <p style="margin-top:6px"><a href="#catalog">القطاعات والخدمات</a> · <a href="#how">كيف تطلب</a> · <a href="#request">طلب خدمة</a> · <a href="#faq">أسئلة شائعة</a></p>
+      <p style="margin-top:6px"><a href="#catalog">القطاعات والخدمات</a> · <a href="#how">كيف تطلب</a> · <a href="#academy">الأكاديمية</a> · <a href="#request">طلب خدمة</a> · <a href="#faq">أسئلة شائعة</a></p>
       <p style="margin-top:10px"><b style="color:var(--ink)">تواصل معنا</b><br/>الهاتف وواتساب: <a href="tel:01002723393"><span dir="ltr">01002723393</span></a> · <a href="https://wa.me/201002723393" target="_blank" rel="noopener">محادثة واتساب مباشرة</a><br/>البريد الإلكتروني: <a href="mailto:scope.info.eg@gmail.com">scope.info.eg@gmail.com</a></p>
     </div>
   </div>
@@ -730,7 +937,7 @@ lang:'<path d="M4 6h9M8.5 4v2c0 4-2 7-4.5 9M6 9.5c1 2.5 3.5 5 6 6"/><path d="m13
 sci:'<path d="M10 3h4M10 3v5.5L4.8 18a2.4 2.4 0 0 0 2.1 3.5h10.2a2.4 2.4 0 0 0 2.1-3.5L14 8.5V3"/><path d="M7.5 15h9"/>',
 docs:'<path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4"/><path d="M9 12h6M9 16h6"/>',
 db:'<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
-consult:'<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/>'
+consult:'<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/>', shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>', cloud:'<path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>', code:'<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>'
 };
 function icon(key,cls){return '<svg class="'+(cls||'')+'" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+IC[key]+'</svg>';}
 
@@ -1030,10 +1237,11 @@ for(var b=0;b<segBtns.length;b++){segBtns[b].addEventListener('click',function()
 document.getElementById('search').addEventListener('input',function(){state.q=this.value.trim();renderGrid();});
 
 /* ================= REQUEST FORM ================= */
+var ACADEMY_COURSES=["أساسيات الأتمتة بـ n8n","أتمتة الأعمال بالذكاء الاصطناعي","بناء أنظمة أتمتة جاهزة للشركات","أساسيات الذكاء الاصطناعي وتعلم الآلة","بناء تطبيقات بالذكاء الاصطناعي","هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء","أساسيات أمن المعلومات وحماية الحسابات","الحماية من الاختراق والنصب الإلكتروني","أمن الشبكات والبيانات للمؤسسات","أساسيات تحليل البيانات وExcel","تحليل البيانات بـ Python","لوحات المتابعة وتصوير البيانات (Dashboards)","أساسيات البرمجة بـ Python","تطوير مواقع الويب (HTML/CSS/JavaScript)","بناء تطبيقات ويب متكاملة","أساسيات الحوسبة السحابية","خدمات AWS السحابية","إدارة ونشر التطبيقات على السحابة","أساسيات التسويق الرقمي","إدارة حملات السوشيال ميديا والإعلانات","تحسين محركات البحث (SEO) والمحتوى"];
 var svcSel=document.getElementById('fService');
 svcSel.innerHTML=SECTORS.map(function(sec){
   return '<optgroup label="'+sec.title+'">'+sec.services.map(function(s){return '<option>'+s.n+'</option>';}).join('')+'</optgroup>';
-}).join('')+'<option>طلب آخر / استشارة عامة</option>';
+}).join('')+'<optgroup label="أكاديمية داتا سكوب — كورسات تدريبية">'+ACADEMY_COURSES.map(function(n){return '<option>'+n+'</option>';}).join('')+'</optgroup>'+'<option>طلب آخر / استشارة عامة</option>';
 var reqOverlay=document.getElementById('reqOverlay');
 function openRequest(){reqOverlay.classList.add('open');reqOverlay.querySelector('.modal').scrollTop=0;}
 function closeRequest(){reqOverlay.classList.remove('open');}
@@ -1046,6 +1254,13 @@ function orderService(name){
   openRequest();
   setTimeout(function(){document.getElementById('fName').focus({preventScroll:true});},80);
 }
+function orderCourse(name){
+  if(name){svcSel.value=name;document.getElementById('fDetails').value='أرغب في التسجيل في كورس: '+name+' — أرجو إرسال التفاصيل وطريقة الحضور.';}
+  openRequest();
+  setTimeout(function(){document.getElementById('fName').focus({preventScroll:true});},80);
+}
+var courseBtns=document.querySelectorAll('.js-course');
+for(var cb=0;cb<courseBtns.length;cb++){courseBtns[cb].addEventListener('click',function(){orderCourse(this.getAttribute('data-course'));});}
 document.getElementById('reqForm').addEventListener('submit',function(e){
   e.preventDefault();
   var name=document.getElementById('fName').value.trim();
