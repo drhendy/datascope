@@ -154,6 +154,47 @@ section{padding:52px 0}
 .academy-note{color:var(--muted);font-size:.95rem;margin-top:18px;text-align:center}
 @media(max-width:700px){.academy-grid{grid-template-columns:1fr}}
 
+/* ---------- course detail & booking ---------- */
+.cd-promo{background:linear-gradient(135deg,var(--primary),var(--teal));color:#fff;border-radius:var(--radius);padding:14px 18px;text-align:center;font-size:1.02rem;margin-bottom:18px}
+.cd-promo s{opacity:.75}
+.course-modal{width:min(920px,100%)}
+.cd-hero{border-radius:16px;padding:22px;background:linear-gradient(135deg,var(--primary),var(--teal));color:#fff;margin-bottom:18px}
+.cd-hero .cd-track{display:inline-block;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700;margin-bottom:10px}
+.cd-hero h3{color:#fff;font-size:1.5rem}
+.cd-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.cd-fact{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.cd-fact b{display:block;font-size:1.25rem;color:var(--primary)}
+.cd-fact span{font-size:.85rem;color:var(--muted)}
+.cd-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:18px}
+.cd-price-now{font-size:1.6rem;font-weight:800;color:var(--primary)}
+.cd-price-old{font-size:1.05rem;color:var(--muted);text-decoration:line-through}
+.cd-price-off{background:#b3261e;color:#fff;border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:700}
+.cd-price-note{font-size:.9rem;color:var(--muted)}
+.cd-price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-top:10px}
+.cd-price-row .cd-price-now{font-size:1.25rem}
+.cd-price-row .cd-price-old{font-size:.95rem}
+.cd-sec{margin-bottom:20px}
+.cd-sec h4{font-size:1.1rem;margin-bottom:8px;padding-inline-start:10px;border-inline-start:4px solid var(--primary)}
+.cd-sec ul{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+.cd-lectures{display:grid;gap:8px}
+.cd-lecture{display:flex;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.cd-lecture .num{width:30px;height:30px;flex:none;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.cd-lecture .t{flex:1;font-weight:600}
+.cd-lecture .d{color:var(--muted);font-size:.88rem;white-space:nowrap}
+.cd-reviews{background:var(--bg);border:1px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted)}
+.cd-cta{position:sticky;bottom:-26px;margin:0 -26px -26px;padding:16px 26px;background:var(--surface);border-top:1px solid var(--line)}
+.cd-cta .btn{width:100%}
+.b-course{background:var(--bg);border-style:dashed !important;color:var(--muted)}
+.cd-order-summary{display:grid;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:16px}
+.cd-order-summary>div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.cd-order-summary span{color:var(--muted);font-size:.92rem}
+.pay-opt{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;cursor:pointer}
+.pay-opt input{margin-top:4px;flex:none}
+.pay-opt b{display:block}
+.pay-opt small{color:var(--muted);font-size:.85rem}
+.pay-note{background:var(--primary-soft);border-radius:12px;padding:12px 14px;font-size:.92rem;margin-bottom:12px}
+@media(max-width:700px){.cd-facts{gap:8px}.cd-fact b{font-size:1.05rem}}
+
 /* ---------- modal ---------- */
 .overlay{position:fixed;inset:0;background:rgba(6,24,33,.55);z-index:90;display:none;align-items:flex-end;justify-content:center;padding:0}
 .overlay.open{display:flex}
@@ -465,8 +506,9 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
     <div class="sec-head">
       <div class="kicker">أكاديمية داتا سكوب</div>
       <h2>أكاديمية داتا سكوب</h2>
-      <p>كورسات تدريبية عملية في أهم قطاعات التكنولوجيا — من الصفر إلى الاحتراف، للأفراد والمؤسسات. اختر مسارك، وسجّل اهتمامك بالكورس ليصلك فريقنا بالتفاصيل.</p>
+      <p>كورسات تدريبية عملية في أهم قطاعات التكنولوجيا — من الصفر إلى الاحتراف، للأفراد والمؤسسات. اختر مسارك، واعرض تفاصيل الكورس واحجز مكانك — وسيتواصل معك فريقنا لتأكيد الحجز.</p>
     </div>
+    <div class="cd-promo">عرض وايت فرايدي — كل كورسات الأكاديمية بـ <b>500 جنيه</b> بدل <s>1500 جنيه</s> — لفترة محدودة</div>
     <div class="academy-grid">
       <article class="track">
         <div class="track-head">
@@ -478,19 +520,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات الأتمتة بـ n8n</h5>
             <p>تعلّم بناء Workflows وربط الأدوات والتطبيقات ببعضها، وأتمت مهامك اليومية المتكررة من الصفر.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات الأتمتة بـ n8n">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات الأتمتة بـ n8n">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>أتمتة الأعمال بالذكاء الاصطناعي</h5>
             <p>ادمج ChatGPT وClaude في أنظمة عملك لكتابة الردود وتحليل البيانات وتنفيذ المهام تلقائيًا.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 16 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أتمتة الأعمال بالذكاء الاصطناعي">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أتمتة الأعمال بالذكاء الاصطناعي">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>بناء أنظمة أتمتة جاهزة للشركات</h5>
             <p>صمّم أنظمة أتمتة متكاملة — تقارير ومتابعة عملاء وإيميلات — وقدّمها كخدمة جاهزة للشركات.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 20 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="بناء أنظمة أتمتة جاهزة للشركات">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="بناء أنظمة أتمتة جاهزة للشركات">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -504,19 +549,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات الذكاء الاصطناعي وتعلم الآلة</h5>
             <p>مدخل عملي لمفاهيم الذكاء الاصطناعي وتعلم الآلة وتطبيقاتها في العمل والحياة اليومية.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات الذكاء الاصطناعي وتعلم الآلة">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات الذكاء الاصطناعي وتعلم الآلة">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>بناء تطبيقات بالذكاء الاصطناعي</h5>
             <p>ابنِ تطبيقات عملية تعتمد على نماذج الذكاء الاصطناعي: من الفكرة إلى منتج يعمل فعلًا.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="بناء تطبيقات بالذكاء الاصطناعي">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="بناء تطبيقات بالذكاء الاصطناعي">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء</h5>
             <p>اكتب أوامر احترافية وابنِ وكلاء أذكياء ينفذون مهام متعددة الخطوات نيابة عنك.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -530,19 +578,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات أمن المعلومات وحماية الحسابات</h5>
             <p>تعلّم حماية حساباتك وأجهزتك وبياناتك من السرقة والاختراق بخطوات عملية بسيطة.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 10 ساعات تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات أمن المعلومات وحماية الحسابات">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات أمن المعلومات وحماية الحسابات">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>الحماية من الاختراق والنصب الإلكتروني</h5>
             <p>اكتشف أساليب الاحتيال والروابط الخبيثة، وتعلّم كيف تحمي نفسك وعملك منها.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="الحماية من الاختراق والنصب الإلكتروني">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="الحماية من الاختراق والنصب الإلكتروني">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>أمن الشبكات والبيانات للمؤسسات</h5>
             <p>أسس حماية شبكات وبيانات المؤسسات: سياسات أمنية وصلاحيات وخطط استجابة للحوادث.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أمن الشبكات والبيانات للمؤسسات">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أمن الشبكات والبيانات للمؤسسات">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -556,19 +607,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات تحليل البيانات وExcel</h5>
             <p>من تنظيف البيانات إلى الجداول المحورية والرسوم البيانية: حلّل بياناتك بثقة باستخدام Excel.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات تحليل البيانات وExcel">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات تحليل البيانات وExcel">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>تحليل البيانات بـ Python</h5>
             <p>استخدم Python ومكتبات Pandas لتحليل مجموعات بيانات كبيرة واستخلاص نتائج دقيقة.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="تحليل البيانات بـ Python">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="تحليل البيانات بـ Python">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>لوحات المتابعة وتصوير البيانات (Dashboards)</h5>
             <p>صمّم لوحات مؤشرات تفاعلية تحوّل الأرقام إلى قرارات واضحة لمديرك أو عميلك.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="لوحات المتابعة وتصوير البيانات (Dashboards)">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="لوحات المتابعة وتصوير البيانات (Dashboards)">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -582,19 +636,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات البرمجة بـ Python</h5>
             <p>ابدأ من الصفر: المتغيرات والشروط والحلقات والدوال، وابنِ أول برامجك خطوة بخطوة.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 16 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات البرمجة بـ Python">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات البرمجة بـ Python">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>تطوير مواقع الويب (HTML/CSS/JavaScript)</h5>
             <p>ابنِ مواقع ويب تفاعلية متجاوبة من الصفر: الهيكل والتصميم والبرمجة.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 20 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="تطوير مواقع الويب (HTML/CSS/JavaScript)">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="تطوير مواقع الويب (HTML/CSS/JavaScript)">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>بناء تطبيقات ويب متكاملة</h5>
             <p>اربط الواجهة بقاعدة بيانات وواجهات برمجية، وابنِ تطبيق ويب كاملًا جاهزًا للنشر.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 24 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="بناء تطبيقات ويب متكاملة">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="بناء تطبيقات ويب متكاملة">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -608,19 +665,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات الحوسبة السحابية</h5>
             <p>افهم مفاهيم السحابة وأنواع الخدمات ونماذج النشر، ومتى تختار كل نموذج.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 10 ساعات تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات الحوسبة السحابية">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات الحوسبة السحابية">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>خدمات AWS السحابية</h5>
             <p>تعامل عملي مع أشهر خدمات Amazon: الحوسبة والتخزين وقواعد البيانات وإدارة الهوية.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 16 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="خدمات AWS السحابية">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="خدمات AWS السحابية">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>إدارة ونشر التطبيقات على السحابة</h5>
             <p>انشر تطبيقاتك على السحابة وأدرها: حاويات ومراقبة ونسخ احتياطي وتوسّع تلقائي.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 18 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="إدارة ونشر التطبيقات على السحابة">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="إدارة ونشر التطبيقات على السحابة">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -634,19 +694,22 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
             <h5>أساسيات التسويق الرقمي</h5>
             <p>مدخل شامل للتسويق عبر الإنترنت: القنوات والجمهور وبناء خطة تسويقية عملية.</p>
             <div class="row"><span class="tag acc">مبتدئ</span><span class="chip">المدة: 12 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="أساسيات التسويق الرقمي">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="أساسيات التسويق الرقمي">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>إدارة حملات السوشيال ميديا والإعلانات</h5>
             <p>خطّط ونفّذ وحلّل حملات إعلانية على منصات التواصل بميزانيات مدروسة.</p>
             <div class="row"><span class="tag acc">متوسط</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="إدارة حملات السوشيال ميديا والإعلانات">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="إدارة حملات السوشيال ميديا والإعلانات">عرض تفاصيل الكورس</button></div>
           </article>
           <article class="svc">
             <h5>تحسين محركات البحث (SEO) والمحتوى</h5>
             <p>حسّن ظهور موقعك في نتائج البحث، واكتب محتوى يجذب الزوار ويحوّلهم إلى عملاء.</p>
             <div class="row"><span class="tag acc">متقدم</span><span class="chip">المدة: 14 ساعة تدريبية</span><span class="chip">أونلاين مباشر + تسجيلات</span></div>
-            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course" data-course="تحسين محركات البحث (SEO) والمحتوى">سجّل اهتمامك</button></div>
+            <div class="cd-price-row"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">وايت فرايدي — لفترة محدودة</span></div>
+            <div class="acts"><button type="button" class="btn btn-primary btn-sm js-course-detail" data-course="تحسين محركات البحث (SEO) والمحتوى">عرض تفاصيل الكورس</button></div>
           </article>
         </div>
       </article>
@@ -789,6 +852,60 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--sur
         </div>
       </div>
     </form>
+  </div>
+</div>
+
+<!-- ================= COURSE DETAIL ================= -->
+<div class="overlay" id="courseOverlay" role="dialog" aria-modal="true" aria-label="تفاصيل الكورس">
+  <div class="modal course-modal">
+    <button type="button" class="close" id="courseClose" aria-label="إغلاق">✕</button>
+    <div id="courseDetailBody"></div>
+  </div>
+</div>
+
+<!-- ================= COURSE BOOKING ================= -->
+<div class="overlay" id="bookOverlay" role="dialog" aria-modal="true" aria-label="حجز كورس">
+  <div class="modal" style="width:min(620px,100%)">
+    <button type="button" class="close" id="bookClose" aria-label="إغلاق">✕</button>
+    <h3>حجز كورس: <span id="bookCourseName"></span></h3>
+    <p class="sub">املأ بياناتك، ثم اختر طريقة الدفع المناسبة لك. سيتواصل معك فريق DataScope لتأكيد الحجز وإتمام الدفع.</p>
+    <div id="bookStep1">
+      <div class="field"><label for="bName">الاسم الكامل *</label><input id="bName" type="text" placeholder="اكتب اسمك بالكامل" autocomplete="name" /></div>
+      <div class="frow">
+        <div class="field"><label for="bPhone">رقم التليفون *</label><input id="bPhone" type="tel" placeholder="01xxxxxxxxx" autocomplete="tel" /></div>
+        <div class="field"><label for="bEmail">البريد الإلكتروني *</label><input id="bEmail" type="email" placeholder="name@mail.com" autocomplete="email" /></div>
+      </div>
+      <div class="field"><label for="bCourse">الكورس</label><input id="bCourse" type="text" readonly class="b-course" /></div>
+      <div class="field"><label for="bTime">الموعد المفضل</label><select id="bTime"><option>مرن</option><option>صباحي</option><option>مسائي</option></select></div>
+      <div class="field"><label for="bNotes">ملاحظات</label><textarea id="bNotes" placeholder="أي ملاحظات أو أسئلة عن الكورس (اختياري)"></textarea></div>
+      <div class="err" id="bookErr">من فضلك أكمل الحقول الإلزامية: الاسم الكامل، رقم التليفون، والبريد الإلكتروني.</div>
+      <button type="button" class="btn btn-primary" id="bookToPay" style="width:100%">متابعة للدفع</button>
+    </div>
+    <div id="bookStep2" style="display:none">
+      <div class="cd-order-summary">
+        <div><span>الكورس</span><b id="payCourseName"></b></div>
+        <div><span>السعر</span><b><span class="cd-price-now">500 جنيه</span> <span class="cd-price-old">1500 جنيه</span></b></div>
+        <div><span>العرض</span><b>وايت فرايدي — لفترة محدودة</b></div>
+      </div>
+      <div class="field"><label>اختر طريقة الدفع *</label>
+        <label class="pay-opt"><input type="radio" name="payMethod" value="بطاقة بنكية (فيزا / ماستركارد)" /> <span><b>بطاقة بنكية — فيزا / ماستركارد</b><small>الدفع بالبطاقة غير مفعّل بعد — اخترها وسنتواصل معك فور تفعيل بوابة الدفع.</small></span></label>
+        <label class="pay-opt"><input type="radio" name="payMethod" value="محفظة إلكترونية" /> <span><b>محفظة إلكترونية</b><small>تحويل يدوي — سنتواصل معك ببيانات التحويل لتأكيد الدفع.</small></span></label>
+        <label class="pay-opt"><input type="radio" name="payMethod" value="إنستاباي" /> <span><b>إنستاباي</b><small>تحويل فوري يدوي — سنتواصل معك ببيانات التحويل لتأكيد الدفع.</small></span></label>
+        <label class="pay-opt"><input type="radio" name="payMethod" value="فوري كاش" /> <span><b>فوري كاش</b><small>الدفع نقدًا من منافذ فوري — سنتواصل معك بكود الدفع لتأكيد الحجز.</small></span></label>
+      </div>
+      <p class="pay-note">إتمام الدفع يتم بالتواصل معك بعد الحجز — لن يُخصم أي مبلغ الآن، وسيتواصل معك فريق DataScope لتأكيد الحجز وإتمام الدفع بالطريقة التي اخترتها.</p>
+      <div class="err" id="bookErr2">من فضلك اختر طريقة الدفع.</div>
+      <div style="display:flex;gap:12px">
+        <button type="button" class="btn btn-ghost" id="bookBack">رجوع</button>
+        <button type="button" class="btn btn-primary" id="bookConfirm" style="flex:1">تأكيد الحجز</button>
+      </div>
+      <div class="save-note saving" id="bookSaveNote" style="display:none">جارٍ حفظ طلب حجزك…</div>
+      <div id="bookWaWrap" style="display:none;margin-top:12px"><a class="btn btn-wa btn-sm" id="bookWa" href="#" target="_blank" rel="noopener">إرسال طلب الحجز عبر واتساب</a></div>
+    </div>
+    <div id="bookSuccess" style="display:none">
+      <div class="save-note ok" style="display:block">تم استلام طلب حجزك بنجاح! سنتواصل معك قريبًا لتأكيد الحجز وإتمام الدفع.</div>
+      <button type="button" class="btn btn-soft" id="bookSuccessClose" style="width:100%">إغلاق</button>
+    </div>
   </div>
 </div>
 
@@ -1237,11 +1354,10 @@ for(var b=0;b<segBtns.length;b++){segBtns[b].addEventListener('click',function()
 document.getElementById('search').addEventListener('input',function(){state.q=this.value.trim();renderGrid();});
 
 /* ================= REQUEST FORM ================= */
-var ACADEMY_COURSES=["أساسيات الأتمتة بـ n8n","أتمتة الأعمال بالذكاء الاصطناعي","بناء أنظمة أتمتة جاهزة للشركات","أساسيات الذكاء الاصطناعي وتعلم الآلة","بناء تطبيقات بالذكاء الاصطناعي","هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء","أساسيات أمن المعلومات وحماية الحسابات","الحماية من الاختراق والنصب الإلكتروني","أمن الشبكات والبيانات للمؤسسات","أساسيات تحليل البيانات وExcel","تحليل البيانات بـ Python","لوحات المتابعة وتصوير البيانات (Dashboards)","أساسيات البرمجة بـ Python","تطوير مواقع الويب (HTML/CSS/JavaScript)","بناء تطبيقات ويب متكاملة","أساسيات الحوسبة السحابية","خدمات AWS السحابية","إدارة ونشر التطبيقات على السحابة","أساسيات التسويق الرقمي","إدارة حملات السوشيال ميديا والإعلانات","تحسين محركات البحث (SEO) والمحتوى"];
 var svcSel=document.getElementById('fService');
 svcSel.innerHTML=SECTORS.map(function(sec){
   return '<optgroup label="'+sec.title+'">'+sec.services.map(function(s){return '<option>'+s.n+'</option>';}).join('')+'</optgroup>';
-}).join('')+'<optgroup label="أكاديمية داتا سكوب — كورسات تدريبية">'+ACADEMY_COURSES.map(function(n){return '<option>'+n+'</option>';}).join('')+'</optgroup>'+'<option>طلب آخر / استشارة عامة</option>';
+}).join('')+'<option>طلب آخر / استشارة عامة</option>';
 var reqOverlay=document.getElementById('reqOverlay');
 function openRequest(){reqOverlay.classList.add('open');reqOverlay.querySelector('.modal').scrollTop=0;}
 function closeRequest(){reqOverlay.classList.remove('open');}
@@ -1254,13 +1370,104 @@ function orderService(name){
   openRequest();
   setTimeout(function(){document.getElementById('fName').focus({preventScroll:true});},80);
 }
-function orderCourse(name){
-  if(name){svcSel.value=name;document.getElementById('fDetails').value='أرغب في التسجيل في كورس: '+name+' — أرجو إرسال التفاصيل وطريقة الحضور.';}
-  openRequest();
-  setTimeout(function(){document.getElementById('fName').focus({preventScroll:true});},80);
+var COURSE_DETAILS={"أساسيات الأتمتة بـ n8n": {"track": "الأتمتة", "level": "مبتدئ", "hours": 12, "desc": "مدخل عملي إلى عالم الأتمتة من الصفر. ستتعلم ما هي الأتمتة ولماذا توفّر ساعات من عملك كل أسبوع، ثم تبني أول Workflows لك على منصة n8n وتربط أدواتك اليومية ببعضها — كل ذلك دون كتابة سطر برمجي واحد.", "learn": ["ما هي الأتمتة وكيف تختار المهام المناسبة للأتمتة", "بناء أول Workflow على n8n خطوة بخطوة", "ربط التطبيقات: البريد والجداول والنماذج والرسائل", "استخدام المحفّزات (Triggers) والشروط والجدولة", "اختبار Workflow وإصلاح الأخطاء الشائعة"], "goals": ["تبني Workflow كامل على n8n من الصفر", "تربط أداتين أو أكثر لتنفيذ مهمة تلقائيًا", "تؤتمت مهمة متكررة من مهامك اليومية", "تعرف متى تستخدم الأتمتة ومتى لا تستخدمها", "تقرأ Workflow جاهزًا وتعدّل عليه بثقة"], "lectures": [{"t": "ما هي الأتمتة؟ ولماذا نحتاجها؟", "d": 90}, {"t": "التعرف على منصة n8n وإنشاء حسابك", "d": 105}, {"t": "أول Workflow: من الفكرة إلى التنفيذ", "d": 90}, {"t": "المحفّزات والجدولة: تشغيل تلقائي في الوقت المناسب", "d": 120}, {"t": "ربط البريد والجداول والنماذج", "d": 105}, {"t": "الشروط والتفرعات داخل Workflow", "d": 90}, {"t": "مشروع ختامي: أتمتة مهمة حقيقية من مهامك", "d": 120}]}, "أتمتة الأعمال بالذكاء الاصطناعي": {"track": "الأتمتة", "level": "متوسط", "hours": 16, "desc": "خذ الأتمتة إلى مستوى أعلى بدمج الذكاء الاصطناعي في أنظمتك. ستتعلم كيف تجعل ChatGPT وClaude يقرآن الرسائل ويكتبان الردود ويحلّلان البيانات داخل Workflows تعمل وحدها، فتتحول أنظمة عملك إلى مساعد ذكي حقيقي.", "learn": ["دمج ChatGPT وClaude داخل Workflows", "كتابة أوامر (Prompts) تجعل الذكاء الاصطناعي يرد بدقة", "أتمتة الرد على رسائل العملاء واستفساراتهم", "تلخيص وتحليل البيانات تلقائيًا بالذكاء الاصطناعي", "بناء مساعد ذكي يتعامل مع البريد والمهام"], "goals": ["تربط ChatGPT وClaude بأنظمتك الحالية", "تبني نظام رد تلقائي على استفسارات العملاء", "تؤتمت تلخيص التقارير والرسائل الطويلة", "تصمّم Workflow يجمع بين الأتمتة والذكاء الاصطناعي", "تقيّم جودة مخرجات الذكاء الاصطناعي وتصحّحها"], "lectures": [{"t": "من الأتمتة العادية إلى الأتمتة الذكية", "d": 120}, {"t": "ربط نماذج الذكاء الاصطناعي بـ n8n", "d": 105}, {"t": "كتابة أوامر فعّالة داخل الأنظمة", "d": 135}, {"t": "الرد التلقائي على رسائل العملاء", "d": 120}, {"t": "تحليل البيانات وتلخيصها تلقائيًا", "d": 120}, {"t": "بناء مساعد بريد ذكي", "d": 120}, {"t": "معالجة الأخطاء وجودة المخرجات", "d": 120}, {"t": "مشروع ختامي: نظام أتمتة ذكي متكامل", "d": 120}]}, "بناء أنظمة أتمتة جاهزة للشركات": {"track": "الأتمتة", "level": "متقدم", "hours": 20, "desc": "حوّل مهارتك في الأتمتة إلى خدمة تبيعها للشركات. ستتعلم تصميم أنظمة أتمتة متكاملة — تقارير ومتابعة عملاء وإيميلات — وتغليفها كمنتج جاهز بعرض واضح وسعر مدروس، والوصول إلى أول عميل.", "learn": ["تصميم أنظمة أتمتة متكاملة لاحتياج شركة كاملة", "بناء أنظمة التقارير اليومية ومتابعة العملاء", "توثيق النظام وتسليمه للعميل بشكل احترافي", "تسعير خدمة الأتمتة وكتابة عرض واضح", "الوصول إلى العملاء وتقديم الخدمة بثقة"], "goals": ["تبني نظام أتمتة متكامل جاهز للتسليم", "تحوّل النظام إلى خدمة بعرض واضح وسعر مدروس", "توثّق نظامك بحيث يستطيع العميل تشغيله", "تقدّم عرضك لأول عميل بثقة", "تدير علاقة مستمرة مع العميل بعد التسليم"], "lectures": [{"t": "ما الذي تشتريه الشركات في الأتمتة؟", "d": 150}, {"t": "تحليل احتياج العميل وتصميم الحل", "d": 135}, {"t": "نظام التقارير اليومية الآلية", "d": 165}, {"t": "نظام تجميع العملاء المحتملين", "d": 150}, {"t": "نظام الإيميلات والمتابعة الآلية", "d": 150}, {"t": "التوثيق والتسليم الاحترافي", "d": 150}, {"t": "التسعير وكتابة العرض", "d": 150}, {"t": "مشروع ختامي: نظام جاهز للبيع", "d": 150}]}, "أساسيات الذكاء الاصطناعي وتعلم الآلة": {"track": "الذكاء الاصطناعي", "level": "مبتدئ", "hours": 12, "desc": "مدخل عملي مبسّط لفهم الذكاء الاصطناعي وتعلم الآلة دون تعقيد رياضي. ستتعرف على المفاهيم الأساسية وأنواع التعلم الآلي، وتجرّب بنفسك أدوات جاهزة تحلّل الصور والنصوص والبيانات — لتفهم ما يستطيع الذكاء الاصطناعي فعله وما لا يستطيع.", "learn": ["مفاهيم الذكاء الاصطناعي وتعلم الآلة بلغة بسيطة", "الفرق بين التعلم المُشرَف وغير المُشرَف والتعزيزي", "تجربة أدوات جاهزة لتحليل النصوص والصور", "تطبيقات الذكاء الاصطناعي في العمل والحياة اليومية", "حدود الذكاء الاصطناعي ومخاطره وأخلاقياته"], "goals": ["تشرح مفاهيم الذكاء الاصطناعي بلغة بسيطة", "تفرّق بين أنواع التعلم الآلي واستخداماتها", "تستخدم أداة ذكاء اصطناعي جاهزة في مهمة عملية", "تقيّم متى يكون الذكاء الاصطناعي هو الحل المناسب", "تتعامل مع أدوات الذكاء الاصطناعي بوعي وأمان"], "lectures": [{"t": "ما هو الذكاء الاصطناعي؟", "d": 90}, {"t": "كيف تتعلم الآلات؟ مفاهيم أساسية", "d": 105}, {"t": "أنواع التعلم الآلي", "d": 90}, {"t": "تجربة عملية: تحليل النصوص", "d": 120}, {"t": "تجربة عملية: التعرف على الصور", "d": 105}, {"t": "تطبيقات في العمل والحياة", "d": 90}, {"t": "الحدود والأخلاقيات والأسئلة الشائعة", "d": 120}]}, "بناء تطبيقات بالذكاء الاصطناعي": {"track": "الذكاء الاصطناعي", "level": "متوسط", "hours": 18, "desc": "من استخدام أدوات الذكاء الاصطناعي إلى بناء تطبيقات تعتمد عليها. ستتعلم ربط نماذج الذكاء الاصطناعي بتطبيقك، ومعالجة مدخلات المستخدم ومخرجات النموذج، حتى تبني منتجًا يعمل فعلًا — من الفكرة إلى الإطلاق.", "learn": ["ربط نماذج الذكاء الاصطناعي عبر واجهات برمجية (APIs)", "تصميم تدفق البيانات داخل تطبيق ذكي", "معالجة مدخلات المستخدم والتحقق منها", "التعامل مع أخطاء النماذج وحدود الاستخدام", "نشر تطبيق ذكاء اصطناعي بسيط للاستخدام"], "goals": ["تبني تطبيقًا يستخدم نموذج ذكاء اصطناعي", "تصمّم واجهة بسيطة لإدخال المستخدم وعرض النتائج", "تتعامل مع مفاتيح API والتكاليف بأمان", "تختبر تطبيقك وتصلح أخطاءه", "تنشر تطبيقًا يعمل ويشاركه الآخرون"], "lectures": [{"t": "من الفكرة إلى التطبيق: دورة الحياة", "d": 135}, {"t": "الواجهات البرمجية لنماذج الذكاء الاصطناعي", "d": 120}, {"t": "بناء أول تطبيق: تلخيص النصوص", "d": 150}, {"t": "معالجة المدخلات والمخرجات", "d": 135}, {"t": "إضافة ذاكرة وسياق للمحادثة", "d": 135}, {"t": "التعامل مع الأخطاء والحدود", "d": 135}, {"t": "النشر والمشاركة", "d": 135}, {"t": "مشروع ختامي: تطبيق ذكي كامل", "d": 135}]}, "هندسة الأوامر (Prompt Engineering) والوكلاء الأذكياء": {"track": "الذكاء الاصطناعي", "level": "متقدم", "hours": 14, "desc": "تعلّم فن كتابة الأوامر الاحترافية التي تجعل نماذج الذكاء الاصطناعي تعمل بدقة، ثم ارتقِ إلى بناء وكلاء أذكياء ينفذون مهام متعددة الخطوات نيابة عنك — يبحثون ويحلّلون ويكتبون وينفذون.", "learn": ["كتابة أوامر احترافية بنتائج متوقعة ودقيقة", "تقنيات: السياق والأمثلة وتقسيم المهام", "بناء وكيل ذكي متعدد الخطوات", "ربط الوكيل بالأدوات ومصادر البيانات", "تقييم الوكلاء وتحسين أدائهم"], "goals": ["تكتب أوامر احترافية لأي مهمة", "تبني وكيلًا ذكيًا ينفذ مهمة متعددة الخطوات", "تربط الوكيل بالأدوات الخارجية", "تقيّم مخرجات الوكيل وتصحّح أخطاءه", "تصمّم وكيلًا موثوقًا يمكن الاعتماد عليه"], "lectures": [{"t": "لماذا تفشل الأوامر؟ أساسيات هندسة الأوامر", "d": 120}, {"t": "تقنيات الأوامر المتقدمة", "d": 105}, {"t": "الأوامر للكتابة والتحليل والبرمجة", "d": 135}, {"t": "ما هو الوكيل الذكي؟", "d": 120}, {"t": "بناء أول وكيل: البحث والتلخيص", "d": 120}, {"t": "ربط الوكيل بالأدوات", "d": 120}, {"t": "مشروع ختامي: وكيل ينفذ مهمة كاملة", "d": 120}]}, "أساسيات أمن المعلومات وحماية الحسابات": {"track": "أمن المعلومات", "level": "مبتدئ", "hours": 10, "desc": "ابدأ حماية نفسك من اليوم. ستتعلم كيف تحمي حساباتك وأجهزتك وبياناتك من السرقة والاختراق بخطوات عملية بسيطة: كلمات مرور قوية، وتحقق بخطوتين، وعادات آمنة يومية — دون أي خلفية تقنية.", "learn": ["إنشاء كلمات مرور قوية وإدارتها بأمان", "تفعيل التحقق بخطوتين في كل حساباتك", "اكتشاف رسائل التصيد والروابط المشبوهة", "تأمين هاتفك وجهازك وشبكة الواي فاي المنزلية", "ماذا تفعل إذا شككت باختراق حسابك"], "goals": ["تؤمّن كل حساباتك المهمة خلال الكورس", "تفعّل التحقق بخطوتين في حساباتك", "تميّز رسائل التصيد قبل الضغط عليها", "تطبّق عادات أمنية يومية بسيطة", "تتصرف بشكل صحيح عند الاشتباه باختراق"], "lectures": [{"t": "لماذا يستهدفونك أنت؟", "d": 90}, {"t": "كلمات المرور وإدارتها", "d": 105}, {"t": "التحقق بخطوتين", "d": 90}, {"t": "التصيد الاحتيالي وكيف تكتشفه", "d": 120}, {"t": "تأمين الأجهزة والشبكات", "d": 90}, {"t": "خطة طوارئ: حسابك مخترق — ماذا تفعل؟", "d": 105}]}, "الحماية من الاختراق والنصب الإلكتروني": {"track": "أمن المعلومات", "level": "متوسط", "hours": 12, "desc": "تعمّق في أساليب الاحتيال الإلكتروني المنتشرة حولك: الرسائل الوهمية، والروابط الخبيثة، وانتحال الشخصيات، وعروض التوظيف والاستثمار الكاذبة. ستتعلم كيف تكشفها قبل الوقوع فيها، وكيف تحمي نفسك وعملك ومن حولك.", "learn": ["أساليب النصب الإلكتروني المنتشرة وكيف تعمل", "تحليل الروابط والرسائل المشبوهة خطوة بخطوة", "انتحال الشخصيات والحسابات المزيفة", "حماية المعاملات المالية والتحويلات", "نشر التوعية وحماية من حولك"], "goals": ["تكشف محاولة نصب قبل الوقوع فيها", "تحلّل رابطًا أو رسالة مشبوهة بثقة", "تحمي معاملاتك المالية عبر الإنترنت", "تتعامل مع محاولة اختراق بهدوء وخطوات صحيحة", "توعّي أسرتك وفريق عملك بمخاطر النصب"], "lectures": [{"t": "خريطة النصب الإلكتروني اليوم", "d": 90}, {"t": "تشريح رسالة احتيال حقيقية", "d": 105}, {"t": "الروابط الخبيثة والمواقع المزيفة", "d": 90}, {"t": "انتحال الشخصيات والحسابات المزيفة", "d": 120}, {"t": "النصب المالي والتحويلات", "d": 105}, {"t": "أدوات التحقق والفحص", "d": 90}, {"t": "مشروع ختامي: حملة توعية صغيرة", "d": 120}]}, "أمن الشبكات والبيانات للمؤسسات": {"track": "أمن المعلومات", "level": "متقدم", "hours": 18, "desc": "أسّس حماية مؤسستك من الداخل والخارج. ستتعلم تصميم سياسات أمنية، وإدارة الصلاحيات، وحماية الشبكات والبيانات، وبناء خطة استجابة للحوادث — بأسلوب عملي يناسب المؤسسات الصغيرة والمتوسطة.", "learn": ["أساسيات حماية الشبكات والجدران النارية", "إدارة الصلاحيات والحسابات داخل المؤسسة", "حماية البيانات: تشفير ونسخ احتياطي", "اكتشاف الحوادث الأمنية والاستجابة لها", "كتابة سياسة أمنية وخطة استجابة للحوادث"], "goals": ["تقيّم الوضع الأمني الحالي لمؤسستك", "تصمّم سياسة صلاحيات وحسابات واضحة", "تضع خطة نسخ احتياطي واستعادة", "تكتب خطة استجابة لحادث أمني", "تبني ثقافة أمنية داخل فريق العمل"], "lectures": [{"t": "التهديدات التي تواجه المؤسسات", "d": 135}, {"t": "حماية الشبكات والجدران النارية", "d": 120}, {"t": "إدارة الهوية والصلاحيات", "d": 150}, {"t": "تشفير البيانات والنسخ الاحتياطي", "d": 135}, {"t": "اكتشاف الحوادث والاستجابة", "d": 135}, {"t": "السياسات الأمنية وكتابتها", "d": 135}, {"t": "التدريب والتوعية داخل المؤسسة", "d": 135}, {"t": "مشروع ختامي: خطة أمنية متكاملة", "d": 135}]}, "أساسيات تحليل البيانات وExcel": {"track": "تحليل البيانات", "level": "مبتدئ", "hours": 12, "desc": "من الجداول المبعثرة إلى قرارات واضحة. ستتعلم تنظيف البيانات وترتيبها، واستخدام الجداول المحورية والدوال والرسوم البيانية في Excel، حتى تحوّل أرقام عملك إلى قصص مفهومة تدعم قراراتك.", "learn": ["تنظيف البيانات وترتيبها بشكل صحيح", "الدوال الأساسية في Excel للتحليل", "الجداول المحورية وتلخيص البيانات", "الرسوم البيانية التي توصل الرسالة", "بناء تقرير تحليلي بسيط وواضح"], "goals": ["تنظّف مجموعة بيانات جاهزة للتحليل", "تستخدم الدوال والجداول المحورية بثقة", "تبني رسومًا بيانية توصل النتيجة", "تستخلص نتيجة واضحة من بياناتك", "تقدّم تقريرًا تحليليًا مختصرًا ومقنعًا"], "lectures": [{"t": "ما هو تحليل البيانات؟", "d": 90}, {"t": "تنظيف البيانات وترتيبها", "d": 105}, {"t": "الدوال الأساسية", "d": 90}, {"t": "الجداول المحورية", "d": 120}, {"t": "الرسوم البيانية", "d": 105}, {"t": "ربط كل شيء: تقريرك الأول", "d": 90}, {"t": "مشروع ختامي: تحليل بيانات حقيقية", "d": 120}]}, "تحليل البيانات بـ Python": {"track": "تحليل البيانات", "level": "متوسط", "hours": 18, "desc": "انتقل من Excel إلى Python لتحليل مجموعات بيانات كبيرة بسرعة ودقة. ستتعلم مكتبات Pandas للتحليل، وتنظيف البيانات برمجيًا، واستخلاص النتائج والرسوم — بمهارات مطلوبة بقوة في سوق العمل.", "learn": ["أساسيات Python اللازمة للتحليل", "مكتبة Pandas لقراءة البيانات وتنظيفها", "التحليل الإحصائي الوصفي واستخلاص النتائج", "تصوير البيانات بمكتبات الرسوم", "أتمتة تقرير تحليلي متكرر"], "goals": ["تقرأ ملفات بيانات وتجهزها للتحليل بـ Python", "تنظّف بيانات كبيرة برمجيًا", "تستخلص نتائج ورسومًا من بياناتك", "تكتب سكربت تحليل يعيد استخدامه", "تقدّم نتائج تحليلك في تقرير واضح"], "lectures": [{"t": "لماذا Python للتحليل؟", "d": 135}, {"t": "أساسيات Python السريعة", "d": 135}, {"t": "Pandas: قراءة البيانات", "d": 135}, {"t": "تنظيف البيانات برمجيًا", "d": 135}, {"t": "التحليل الإحصائي الوصفي", "d": 135}, {"t": "تصوير البيانات", "d": 135}, {"t": "أتمتة التقرير التحليلي", "d": 135}, {"t": "مشروع ختامي: تحليل مجموعة بيانات كاملة", "d": 135}]}, "لوحات المتابعة وتصوير البيانات (Dashboards)": {"track": "تحليل البيانات", "level": "متقدم", "hours": 14, "desc": "صمّم لوحات مؤشرات تفاعلية تحوّل الأرقام إلى قرارات. ستتعلم مبادئ تصوير البيانات واختيار الرسوم المناسبة، ثم تبني لوحة متابعة حية تعرض مؤشرات عملك لحظة بلحظة.", "learn": ["مبادئ تصوير البيانات واختيار الرسوم", "تصميم لوحة مؤشرات واضحة وسهلة القراءة", "ربط اللوحة بمصادر بيانات حية", "مؤشرات الأداء الرئيسية (KPIs) وقياسها", "مشاركة اللوحة وتحديثها تلقائيًا"], "goals": ["تصمّم لوحة مؤشرات من الصفر", "تختار الرسوم المناسبة لكل نوع بيانات", "تربط لوحتك بمصدر بيانات حي", "تحدّد مؤشرات أداء مناسبة لعملك", "تشارك لوحة تفاعلية مع مديرك أو عميلك"], "lectures": [{"t": "لماذا اللوحات؟ من الأرقام إلى القرار", "d": 120}, {"t": "مبادئ تصوير البيانات", "d": 105}, {"t": "اختيار الرسوم المناسبة", "d": 135}, {"t": "بناء أول لوحة مؤشرات", "d": 120}, {"t": "مؤشرات الأداء الرئيسية", "d": 120}, {"t": "الربط بمصادر حية والتحديث", "d": 120}, {"t": "مشروع ختامي: لوحة متابعة كاملة", "d": 120}]}, "أساسيات البرمجة بـ Python": {"track": "البرمجة وتطوير البرمجيات", "level": "مبتدئ", "hours": 16, "desc": "ابدأ البرمجة من الصفر خطوة بخطوة بلغة Python السهلة والمطلوبة. ستتعلم المتغيرات والشروط والحلقات والدوال، وتكتب برامجك الأولى بنفسك — حتى نهاية الكورس ستكون قادرًا على بناء برامج صغيرة تحل مشكلات حقيقية.", "learn": ["المتغيرات وأنواع البيانات", "الشروط واتخاذ القرار في البرنامج", "الحلقات وتكرار المهام", "الدوال وتنظيم الكود", "قراءة الملفات وكتابتها"], "goals": ["تكتب برنامج Python من الصفر", "تستخدم الشروط والحلقات لحل مشكلة", "تنظّم كودك في دوال واضحة", "تتعامل مع الملفات والنصوص", "تبني برنامجًا صغيرًا مفيدًا من فكرتك"], "lectures": [{"t": "ما هي البرمجة؟ ولماذا Python؟", "d": 120}, {"t": "المتغيرات وأنواع البيانات", "d": 105}, {"t": "الشروط", "d": 135}, {"t": "الحلقات", "d": 120}, {"t": "القوائم والقواميس", "d": 120}, {"t": "الدوال", "d": 120}, {"t": "الملفات والأخطاء", "d": 120}, {"t": "مشروع ختامي: برنامجك الأول", "d": 120}]}, "تطوير مواقع الويب (HTML/CSS/JavaScript)": {"track": "البرمجة وتطوير البرمجيات", "level": "متوسط", "hours": 20, "desc": "ابنِ مواقع ويب تفاعلية متجاوبة من الصفر. ستتعلم بناء الهيكل بـ HTML، والتصميم بـ CSS، والتفاعلية بـ JavaScript — لتنتهي بموقع كامل يعمل على الهاتف والحاسوب.", "learn": ["بناء صفحات بـ HTML بشكل صحيح", "التصميم المتجاوب بـ CSS", "التفاعلية بـ JavaScript والتعامل مع الأحداث", "جلب البيانات من واجهات برمجية", "نشر موقعك على الإنترنت"], "goals": ["تبني صفحة ويب كاملة من الصفر", "تصمّم موقعًا متجاوبًا يعمل على كل الشاشات", "تضيف تفاعلية بـ JavaScript", "تجلب بيانات وتعرضها ديناميكيًا", "تنشر موقعك وتشاركه برابط عام"], "lectures": [{"t": "كيف يعمل الويب؟", "d": 150}, {"t": "HTML: هيكل الصفحة", "d": 135}, {"t": "CSS: التصميم والألوان", "d": 165}, {"t": "CSS: التخطيط المتجاوب", "d": 150}, {"t": "JavaScript: الأساسيات", "d": 150}, {"t": "JavaScript: التعامل مع الصفحة والأحداث", "d": 150}, {"t": "جلب البيانات من API", "d": 150}, {"t": "مشروع ختامي: موقع كامل ومنشور", "d": 150}]}, "بناء تطبيقات ويب متكاملة": {"track": "البرمجة وتطوير البرمجيات", "level": "متقدم", "hours": 24, "desc": "من موقع ثابت إلى تطبيق ويب كامل: واجهة وقاعدة بيانات وواجهات برمجية ومستخدمون. ستتعلم ربط كل الطبقات معًا، وإدارة الحسابات والصلاحيات، ونشر تطبيق جاهز للاستخدام الحقيقي.", "learn": ["بنية تطبيق الويب: واجهة وخادم وقاعدة بيانات", "بناء واجهات برمجية (APIs) خاصة بك", "قواعد البيانات وحفظ البيانات", "الحسابات وتسجيل الدخول والصلاحيات", "النشر والمراقبة والصيانة"], "goals": ["تبني تطبيق ويب متكامل من الصفر", "تصمّم قاعدة بيانات وتنفذ عملياتها", "تنفذ تسجيل دخول وصلاحيات", "تنشر تطبيقك على خادم حقيقي", "تراقب تطبيقك وتصلح مشكلاته"], "lectures": [{"t": "بنية التطبيقات المتكاملة", "d": 180}, {"t": "قواعد البيانات: التصميم", "d": 165}, {"t": "بناء API خاص بك", "d": 195}, {"t": "ربط الواجهة بالخادم", "d": 180}, {"t": "الحسابات والصلاحيات", "d": 180}, {"t": "رفع الملفات والوسائط", "d": 180}, {"t": "النشر والمراقبة", "d": 180}, {"t": "مشروع ختامي: تطبيق كامل منشور", "d": 180}]}, "أساسيات الحوسبة السحابية": {"track": "الحوسبة السحابية", "level": "مبتدئ", "hours": 10, "desc": "افهم السحابة قبل أن تنقل عملك إليها. ستتعرف على مفاهيم الحوسبة السحابية وأنواع الخدمات ونماذج النشر، ومتى تختار كل نموذج — بلغة بسيطة وأمثلة من الحياة العملية.", "learn": ["ما هي السحابة؟ ولماذا نستخدمها؟", "أنواع الخدمات: IaaS وPaaS وSaaS", "نماذج النشر: عامة وخاصة وهجينة", "التكلفة والأمان في السحابة", "متى تنتقل إلى السحابة ومتى لا"], "goals": ["تشرح مفاهيم السحابة بلغة بسيطة", "تفرّق بين أنواع الخدمات ونماذج النشر", "تقيّم هل السحابة مناسبة لعملك", "تحسب التكلفة التقريبية لخدمة سحابية", "تتخذ قرار انتقال مدروسًا"], "lectures": [{"t": "ما هي الحوسبة السحابية؟", "d": 90}, {"t": "أنواع الخدمات", "d": 105}, {"t": "نماذج النشر", "d": 90}, {"t": "التكلفة: كيف تُحسب؟", "d": 120}, {"t": "الأمان في السحابة", "d": 90}, {"t": "قرار الانتقال: دراسة حالة", "d": 105}]}, "خدمات AWS السحابية": {"track": "الحوسبة السحابية", "level": "متوسط", "hours": 16, "desc": "تعامل عملي مع أشهر خدمات Amazon السحابية. ستتعلم الحوسبة والتخزين وقواعد البيانات وإدارة الهوية على AWS — بتمارين عملية تنفذها بنفسك على حساب تجريبي.", "learn": ["إنشاء حساب AWS والتعامل مع وحدة التحكم", "الحوسبة السحابية EC2 وإطلاق خادم", "التخزين S3 وإدارة الملفات", "قواعد البيانات السحابية", "إدارة الهوية والصلاحيات IAM"], "goals": ["تطلق خادمًا سحابيًا على AWS", "تخزّن ملفات وتديرها عبر S3", "تنشئ قاعدة بيانات سحابية", "تضبط صلاحيات وهوية بشكل آمن", "تدير تكاليف خدماتك وتتجنب المفاجآت"], "lectures": [{"t": "التعرف على AWS وإنشاء الحساب", "d": 120}, {"t": "الحوسبة: إطلاق أول خادم EC2", "d": 105}, {"t": "التخزين: S3 من الأساس", "d": 135}, {"t": "قواعد البيانات السحابية", "d": 120}, {"t": "إدارة الهوية IAM", "d": 120}, {"t": "الشبكات داخل السحابة", "d": 120}, {"t": "مراقبة التكاليف", "d": 120}, {"t": "مشروع ختامي: تطبيق منشور على AWS", "d": 120}]}, "إدارة ونشر التطبيقات على السحابة": {"track": "الحوسبة السحابية", "level": "متقدم", "hours": 18, "desc": "انشر تطبيقاتك على السحابة وأدرها باحتراف. ستتعلم الحاويات، والنشر التلقائي، والمراقبة، والنسخ الاحتياطي، والتوسّع التلقائي — حتى يعمل تطبيقك باستقرار مهما زاد عدد المستخدمين.", "learn": ["الحاويات (Containers) ولماذا نستخدمها", "النشر التلقائي وخطوط النشر (CI/CD)", "مراقبة التطبيقات والتنبيهات", "النسخ الاحتياطي واستعادة البيانات", "التوسّع التلقائي ومواجهة الضغط"], "goals": ["تغلّف تطبيقك في حاوية وتنشره", "تبني خط نشر تلقائي", "تراقب تطبيقك وتستقبل التنبيهات", "تضع خطة نسخ احتياطي واستعادة", "تجهّز تطبيقك للتوسّع مع زيادة المستخدمين"], "lectures": [{"t": "من النشر اليدوي إلى النشر الاحترافي", "d": 135}, {"t": "الحاويات خطوة بخطوة", "d": 120}, {"t": "النشر التلقائي CI/CD", "d": 150}, {"t": "المراقبة والتنبيهات", "d": 135}, {"t": "النسخ الاحتياطي والاستعادة", "d": 135}, {"t": "التوسّع التلقائي", "d": 135}, {"t": "الأمان في بيئة الإنتاج", "d": 135}, {"t": "مشروع ختامي: نشر تطبيق كامل", "d": 135}]}, "أساسيات التسويق الرقمي": {"track": "التسويق الرقمي", "level": "مبتدئ", "hours": 12, "desc": "مدخل شامل للتسويق عبر الإنترنت. ستتعلم القنوات الرئيسية، وتحديد الجمهور، وبناء خطة تسويقية عملية تناسب ميزانيتك — لتوصّل منتجك أو خدمتك إلى من يبحث عنها.", "learn": ["قنوات التسويق الرقمي الرئيسية", "تحديد الجمهور المستهدف وشخصياته", "بناء خطة تسويقية عملية", "قياس النتائج والمؤشرات الأساسية", "أخطاء شائعة يجب تجنبها"], "goals": ["تحدّد جمهورك المستهدف بدقة", "تبني خطة تسويقية لمنتج حقيقي", "تختار القنوات المناسبة لميزانيتك", "تقيس نتائج حملة بسيطة", "تتجنب أكثر أخطاء المبتدئين شيوعًا"], "lectures": [{"t": "ما هو التسويق الرقمي؟", "d": 90}, {"t": "القنوات الرئيسية", "d": 105}, {"t": "الجمهور المستهدف", "d": 90}, {"t": "بناء الخطة التسويقية", "d": 120}, {"t": "قياس النتائج", "d": 105}, {"t": "الأخطاء الشائعة", "d": 90}, {"t": "مشروع ختامي: خطة تسويقية كاملة", "d": 120}]}, "إدارة حملات السوشيال ميديا والإعلانات": {"track": "التسويق الرقمي", "level": "متوسط", "hours": 14, "desc": "خطّط ونفّذ وحلّل حملات إعلانية على منصات التواصل بميزانيات مدروسة. ستتعلم إنشاء الحملات واستهداف الجمهور وكتابة إعلانات جذابة، ثم قراءة النتائج وتحسين الأداء.", "learn": ["إنشاء حملة إعلانية من الصفر", "استهداف الجمهور بدقة", "كتابة نصوص إعلانية جذابة", "إدارة الميزانية وتحسين الإنفاق", "قراءة التقارير وتحسين الحملات"], "goals": ["تنشئ حملة إعلانية كاملة", "تستهدف جمهورك بدقة", "تكتب إعلانًا يجذب النقرات", "تدير ميزانية حملة دون إهدار", "تحسّن حملة بناءً على نتائجها"], "lectures": [{"t": "منصات الإعلانات: نظرة عامة", "d": 120}, {"t": "إنشاء أول حملة", "d": 105}, {"t": "الاستهداف الدقيق", "d": 135}, {"t": "كتابة الإعلانات", "d": 120}, {"t": "الميزانية وتحسين الإنفاق", "d": 120}, {"t": "قراءة التقارير", "d": 120}, {"t": "مشروع ختامي: حملة كاملة بميزانية محددة", "d": 120}]}, "تحسين محركات البحث (SEO) والمحتوى": {"track": "التسويق الرقمي", "level": "متقدم", "hours": 14, "desc": "حسّن ظهور موقعك في نتائج البحث، واكتب محتوى يجذب الزوار ويحوّلهم إلى عملاء. ستتعلم البحث عن الكلمات المفتاحية، وتحسين الصفحات تقنيًا، وبناء استراتيجية محتوى مستدامة.", "learn": ["كيف تعمل محركات البحث؟", "البحث عن الكلمات المفتاحية", "تحسين الصفحات والمحتوى", "الروابط وبناء السلطة", "قياس نتائج SEO وتحسينها"], "goals": ["تبحث عن كلمات مفتاحية مناسبة لموقعك", "تحسّن صفحة لتصدر نتائج البحث", "تبني خطة محتوى شهرية", "تقيس أداء موقعك في البحث", "تحسّن ترتيب موقعك باستمرار"], "lectures": [{"t": "كيف تعمل محركات البحث؟", "d": 120}, {"t": "البحث عن الكلمات المفتاحية", "d": 105}, {"t": "تحسين الصفحات", "d": 135}, {"t": "المحتوى الذي يتصدر", "d": 120}, {"t": "الروابط وبناء السلطة", "d": 120}, {"t": "أدوات القياس والتحليل", "d": 120}, {"t": "مشروع ختامي: خطة SEO لموقع حقيقي", "d": 120}]}};
+/* ================= ACADEMY: course detail + booking ================= */
+function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function priceHtml(){return '<div class="cd-price"><span class="cd-price-now">500 جنيه</span><span class="cd-price-old">1500 جنيه</span><span class="cd-price-off">خصم 67%</span><span class="cd-price-note">عرض وايت فرايدي — لفترة محدودة</span></div>';}
+var courseOverlay=document.getElementById('courseOverlay');
+function openCourseDetail(name){
+  var c=COURSE_DETAILS[name]; if(!c) return;
+  var lec=c.lectures.map(function(l,i){return '<div class="cd-lecture"><span class="num">'+(i+1)+'</span><span class="t">'+escHtml(l.t)+'</span><span class="d">'+l.d+' دقيقة</span></div>';}).join('');
+  var html='<div class="course-detail">'
+   +'<div class="cd-hero"><span class="cd-track">'+escHtml(c.track)+'</span><h3>'+escHtml(name)+'</h3></div>'
+   +'<div class="cd-facts"><div class="cd-fact"><b>'+c.lectures.length+' محاضرة</b><span>عدد المحاضرات</span></div><div class="cd-fact"><b>'+c.hours+' ساعة</b><span>مدة الدورة</span></div><div class="cd-fact"><b>'+escHtml(c.level)+'</b><span>المستوى</span></div></div>'
+   +priceHtml()
+   +'<div class="cd-sec"><h4>الوصف</h4><p>'+escHtml(c.desc)+'</p></div>'
+   +'<div class="cd-sec"><h4>هتتعلم ايه في الكورس؟</h4><ul>'+c.learn.map(function(x){return '<li>'+escHtml(x)+'</li>';}).join('')+'</ul></div>'
+   +'<div class="cd-sec"><h4>أهداف الدورة</h4><p>في آخر الكورس هتبقى قادر:</p><ul>'+c.goals.map(function(x){return '<li>'+escHtml(x)+'</li>';}).join('')+'</ul></div>'
+   +'<div class="cd-sec"><h4>محتوى الدورة</h4><div class="cd-lectures">'+lec+'</div></div>'
+   +'<div class="cd-sec"><h4>التقييمات</h4><div class="cd-reviews">لا توجد تقييمات بعد — كن أول من يقيّم هذا الكورس بعد حضوره.</div></div>'
+   +'<div class="cd-cta"><button type="button" class="btn btn-primary" id="cdBookBtn">احجز مكانك في الكورس</button></div></div>';
+  document.getElementById('courseDetailBody').innerHTML=html;
+  document.getElementById('cdBookBtn').addEventListener('click',function(){closeCourseDetail();openBooking(name);});
+  courseOverlay.classList.add('open');courseOverlay.querySelector('.modal').scrollTop=0;
 }
-var courseBtns=document.querySelectorAll('.js-course');
-for(var cb=0;cb<courseBtns.length;cb++){courseBtns[cb].addEventListener('click',function(){orderCourse(this.getAttribute('data-course'));});}
+function closeCourseDetail(){courseOverlay.classList.remove('open');}
+document.getElementById('courseClose').addEventListener('click',closeCourseDetail);
+courseOverlay.addEventListener('click',function(e){if(e.target===courseOverlay)closeCourseDetail();});
+var detailBtns=document.querySelectorAll('.js-course-detail');
+for(var db=0;db<detailBtns.length;db++){detailBtns[db].addEventListener('click',function(){openCourseDetail(this.getAttribute('data-course'));});}
+var bookOverlay=document.getElementById('bookOverlay');
+var bookCourse='';
+function openBooking(name){
+  bookCourse=name||'';
+  document.getElementById('bookCourseName').textContent=bookCourse;
+  document.getElementById('bCourse').value=bookCourse;
+  document.getElementById('bookStep1').style.display='';
+  document.getElementById('bookStep2').style.display='none';
+  document.getElementById('bookSuccess').style.display='none';
+  document.getElementById('bookSaveNote').style.display='none';
+  document.getElementById('bookWaWrap').style.display='none';
+  document.getElementById('bookErr').classList.remove('show');
+  document.getElementById('bookErr2').classList.remove('show');
+  bookOverlay.classList.add('open');bookOverlay.querySelector('.modal').scrollTop=0;
+  setTimeout(function(){document.getElementById('bName').focus({preventScroll:true});},80);
+}
+function closeBooking(){bookOverlay.classList.remove('open');}
+document.getElementById('bookClose').addEventListener('click',closeBooking);
+bookOverlay.addEventListener('click',function(e){if(e.target===bookOverlay)closeBooking();});
+document.getElementById('bookSuccessClose').addEventListener('click',closeBooking);
+document.getElementById('bookToPay').addEventListener('click',function(){
+  var name=document.getElementById('bName').value.trim();
+  var phone=document.getElementById('bPhone').value.trim();
+  var email=document.getElementById('bEmail').value.trim();
+  var err=document.getElementById('bookErr');
+  if(!name||!phone||!email||!bookCourse){err.classList.add('show');return;}
+  err.classList.remove('show');
+  document.getElementById('payCourseName').textContent=bookCourse;
+  document.getElementById('bookStep1').style.display='none';
+  document.getElementById('bookStep2').style.display='';
+  bookOverlay.querySelector('.modal').scrollTop=0;
+});
+document.getElementById('bookBack').addEventListener('click',function(){
+  document.getElementById('bookStep2').style.display='none';
+  document.getElementById('bookStep1').style.display='';
+});
+document.getElementById('bookConfirm').addEventListener('click',function(){
+  var name=document.getElementById('bName').value.trim();
+  var phone=document.getElementById('bPhone').value.trim();
+  var email=document.getElementById('bEmail').value.trim();
+  var time=document.getElementById('bTime').value;
+  var notes=document.getElementById('bNotes').value.trim();
+  var methodEl=document.querySelector('input[name="payMethod"]:checked');
+  var method=methodEl?methodEl.value:'';
+  var err=document.getElementById('bookErr2');
+  if(!method){err.classList.add('show');return;}
+  err.classList.remove('show');
+  var details='حجز كورس: '+bookCourse+'\nالسعر: 500 جنيه (بدل 1500 جنيه — عرض وايت فرايدي)\nطريقة الدفع المختارة: '+method+'\nالموعد المفضل: '+time+(notes?'\nملاحظات: '+notes:'');
+  var payload={name:name,phone:phone,email:email,client_type:'individual',service:'حجز كورس أكاديمية: '+bookCourse,scope:null,details:details,duration_days:null,delivery_date:null,contact_method:'whatsapp',execution_method:'remote',status:'new',updated_at:new Date().toISOString()};
+  var note=document.getElementById('bookSaveNote');
+  note.style.display='block';note.className='save-note saving';note.textContent='جارٍ حفظ طلب حجزك…';
+  var txt='حجز كورس — DataScope\nالاسم الكامل: '+name+'\nرقم التليفون: '+phone+'\nالبريد الإلكتروني: '+email+'\nالكورس: '+bookCourse+'\nالسعر: 500 جنيه (بدل 1500 — وايت فرايدي)\nطريقة الدفع: '+method+'\nالموعد المفضل: '+time+(notes?'\nملاحظات: '+notes:'');
+  document.getElementById('bookWa').href='https://wa.me/201002723393?text='+encodeURIComponent(txt);
+  function bookFail(errObj){
+    if(errObj){try{console.error('DataScope booking save error:',errObj);}catch(e){}}
+    note.className='save-note fail';
+    var detail='';
+    if(errObj&&(errObj.message||errObj.code)){detail=' ('+((errObj.code?errObj.code+': ':'')+(errObj.message||''))+')';}
+    note.textContent='تنبيه: تعذّر حفظ طلب حجزك في المنصة الآن'+detail+'. من فضلك أرسل طلبك عبر واتساب بالأسفل حتى يصلنا بالتأكيد.';
+    document.getElementById('bookWaWrap').style.display='block';
+  }
+  if(window.__sb){
+    window.__sb.from('service_requests').insert(payload).then(function(res){
+      if(res.error){bookFail(res.error);return;}
+      document.getElementById('bookStep2').style.display='none';
+      note.style.display='none';
+      document.getElementById('bookSuccess').style.display='block';
+    },function(netErr){bookFail(netErr);});
+  }else{bookFail(null);}
+});
+
 document.getElementById('reqForm').addEventListener('submit',function(e){
   e.preventDefault();
   var name=document.getElementById('fName').value.trim();
